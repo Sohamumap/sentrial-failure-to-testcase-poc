@@ -68,7 +68,7 @@ python3 -m pytest -q     # runs the tests (4 passed)
 
 Baseline vs candidate:
   REG-001 fixed          payments.refund: amount <n> exceeds captured <n>
-  REG-002 still failing  orders.get: invalid id <s>
+  REG-002 NEWLY BROKEN   orders.get: invalid id <s>
   REG-003 fixed          output: wrong policy fact
 ```
 
