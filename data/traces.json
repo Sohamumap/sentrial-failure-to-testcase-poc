@@ -1,0 +1,9 @@
+[
+ {"id": 1, "input": "refund order 1182", "steps": [{"tool": "orders.get"}, {"tool": "payments.refund", "error": "amount 49.99 exceeds captured 0"}]},
+ {"id": 2, "input": "please refund my order 9921 asap", "steps": [{"tool": "orders.get"}, {"tool": "payments.refund", "error": "amount 120 exceeds captured 0"}]},
+ {"id": 3, "input": "where is order 77", "steps": [{"tool": "orders.get", "error": "invalid id '77'"}]},
+ {"id": 4, "input": "track order 12", "steps": [{"tool": "orders.get", "error": "invalid id '12'"}]},
+ {"id": 5, "input": "refund 5521", "steps": [{"tool": "orders.get"}, {"tool": "payments.refund", "error": "amount 15 exceeds captured 0"}]},
+ {"id": 6, "input": "what is your return window", "steps": [{"tool": "kb.search"}], "output": "60 days", "judge": "fail", "judge_reason": "wrong policy fact", "expected": {"contains": "30 days"}},
+ {"id": 7, "input": "change my address", "steps": [{"tool": "account.update"}], "output": "done"}
+]
